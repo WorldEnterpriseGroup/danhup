@@ -14,9 +14,9 @@ $(document).ready(function(){
     // Main slideshow displayed on the home
     $('#vegas-background').vegas({
         slides: [
-            { src: 'img/slide-1.jpg' },
-            { src: 'img/slide-2.jpg' }, // Remove this line and the next one if you want only one static picture
-            { src: 'img/slide-3.jpg' }, // ...
+            { src: 'img/slide-1.webp' },
+            { src: 'img/slide-2.webp' }, // Remove this line and the next one if you want only one static picture
+            { src: 'img/slide-3.webp' }, // ...
         ],
 
         // Delay beetween slides in milliseconds.
@@ -29,9 +29,9 @@ $(document).ready(function(){
     // Second slideshow displayed in the right panel
     $('.header-right').vegas({
         slides: [
-            { src: 'img/right-slide-1.jpg' },
-            { src: 'img/right-slide-2.jpg' }, // Remove this line and the next one if you want only one static picture
-            { src: 'img/right-slide-3.jpg' }, // ...
+            { src: 'img/right-slide-1.webp' },
+            { src: 'img/right-slide-2.webp' }, // Remove this line and the next one if you want only one static picture
+            { src: 'img/right-slide-3.webp' }, // ...
         ],
 
         // Delay beetween slides in milliseconds.
